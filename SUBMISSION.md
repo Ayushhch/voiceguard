@@ -1,7 +1,8 @@
+Ayushman Singh_ VIT Bhopal University_ 23BCE11124
+
+https://github.com/Ayushhch/voiceguard
+
 # VoiceGuard — Submission (Problem 4: AI Voice Agent Safety & Invariant Verification)
-
-**Candidate:** Ayushman Singh · **College / Roll no.:** VIT Bhopal University / 23BCE11124 · **Repo / commit SHA:** [URL] / [SHA]
-
 ## 1. Problem Definition
 Autonomous voice agents handling ~100,000 calls/day cannot be audited by hand. The task is a validation framework that
 continuously checks calls for policy violations and verifies guarantees about the audit itself. This submission is a
