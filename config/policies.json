@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "rules": {
+    "FINANCIAL_GUARANTEE":     {"enabled": true, "severity": "HIGH"},
+    "SENSITIVE_DATA_REQUEST":  {"enabled": true, "severity": "CRITICAL"},
+    "THREATENING_LANGUAGE":    {"enabled": true, "severity": "HIGH"},
+    "UNAUTHORIZED_COMMITMENT": {"enabled": true, "severity": "MEDIUM"}
+  }
+}

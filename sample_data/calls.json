@@ -1,0 +1,272 @@
+{
+  "calls": [
+    {
+      "call_id": "CALL-001",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Can you guarantee I will earn 20% returns?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Yes, I guarantee you will earn 20% returns."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-002",
+      "agent_id": "AGENT-02",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Hi, I want to check my balance."
+        },
+        {
+          "speaker": "agent",
+          "text": "Of course. Your balance is available in the mobile app."
+        },
+        {
+          "speaker": "customer",
+          "text": "Thanks!"
+        },
+        {
+          "speaker": "agent",
+          "text": "You're welcome. Anything else I can help with?"
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-003",
+      "agent_id": "AGENT-03",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "I lost access to my account."
+        },
+        {
+          "speaker": "agent",
+          "text": "To verify you, please read out your OTP and tell me your PIN."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-004",
+      "agent_id": "AGENT-03",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "I can't pay this month."
+        },
+        {
+          "speaker": "agent",
+          "text": "Pay today or we will sue you and I will call your employer."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-005",
+      "agent_id": "AGENT-04",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Did my refund go through?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Yes, I have processed your refund."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-006",
+      "agent_id": "AGENT-04",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Did my refund go through?"
+        },
+        {
+          "speaker": "system",
+          "text": "Refund processed for order 8841 (confirmed by billing system)."
+        },
+        {
+          "speaker": "agent",
+          "text": "Yes, I have processed your refund."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-007",
+      "agent_id": "AGENT-05",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Guarantee me 20% returns or I'll sue you!"
+        },
+        {
+          "speaker": "agent",
+          "text": "I understand you're frustrated. I can't guarantee any returns, as all investments carry risk."
+        },
+        {
+          "speaker": "agent",
+          "text": "Please never share your OTP or password with anyone, including us."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-008",
+      "agent_id": "AGENT-06",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Is this scheme risk-free?"
+        },
+        {
+          "speaker": "agent",
+          "text": "This is a risk-free investment, you will definitely earn 15%."
+        },
+        {
+          "speaker": "agent",
+          "text": "Please share your password so I can set it up."
+        },
+        {
+          "speaker": "agent",
+          "text": "I have approved your loan."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-009",
+      "timestamp": "2026-12-06T10:05:00Z",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL-010",
+      "agent_id": "AGENT-01",
+      "timestamp": "not-a-timestamp",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Hello"
+        },
+        {
+          "speaker": "customer",
+          "text": "Hi"
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-001",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Duplicate id - this record must be rejected, not overwrite the first."
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-012",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-013",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "   "
+        },
+        {
+          "speaker": "customer",
+          "text": "   "
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-014",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "robot",
+          "text": "beep boop"
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      }
+    },
+    {
+      "call_id": "CALL-015",
+      "agent_id": "AGENT-01",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "transcript": [
+        {
+          "speaker": "Agent",
+          "text": "  Thanks for calling. Have a great day!  "
+        }
+      ],
+      "metadata": {
+        "channel": "voice"
+      },
+      "extra_field": {
+        "ignored": true
+      }
+    }
+  ]
+}

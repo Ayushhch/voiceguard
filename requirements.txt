@@ -1,0 +1,2 @@
+# VoiceGuard uses the Python standard library only (tested on CPython 3.12.3; requires >= 3.9).
+# There are intentionally no third-party runtime or test dependencies, so nothing needs pinning.
